@@ -7,7 +7,7 @@ type SocialConfig = {
 
 export const siteConfig = {
   name: "Dennis Henle",
-  title: "Mobile Developer",
+  title: "Mobile and AI Developer",
   description: "Portfolio website of Dennis Henle",
   accentColor: "#0AFC7D",
   darkMode: true,
