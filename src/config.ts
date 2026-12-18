@@ -20,6 +20,12 @@ export const siteConfig = {
   skills: ["Flutter", "Swift", "Javascript", "React", "Node.js", "Python", "Docker"],
   projects: [
     {
+      name: "Fullstack GPT",
+      description: "A ~176M decoder-only GPT built from scratch in pure PyTorch: data pipeline, pretraining, SFT, eval, Hugging Face deploy, and GGUF/Ollama export.",
+      link: "https://github.com/dennishenle/fullstack-gpt",
+      skills: ["Python", "PyTorch", "Hugging Face"],
+    },
+    {
       name: "Zeitlupius Time Tracker",
       description: "Terminal-based time tracker with a TUI and CLI, written in Rust.",
       link: "https://github.com/dennishenle/zeitlupius",
